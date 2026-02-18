@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>رسالة داليا</title>
+  <style>
+    body {
+      font-family: "Tahoma", sans-serif;
+      background-color: #f0f0f0;
+      text-align: center;
+      margin-top: 100px;
+    }
+    input {
+      padding: 10px;
+      font-size: 18px;
+      border: 2px solid #333;
+      border-radius: 5px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 18px;
+      margin-left: 10px;
+      cursor: pointer;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 5px;
+    }
+    .message {
+      margin-top: 30px;
+      font-size: 22px;
+      color: #d6336c;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h2>اكتب الكود السري</h2>
+  <input type="text" id="userInput" placeholder="ادخل الكود هنا">
+  <button onclick="checkCode()">عرض الرسالة</button>
+
+  <div class="message" id="message"></div>
+
+  <script>
+    function checkCode() {
+      const input = document.getElementById("userInput").value;
+      const messageDiv = document.getElementById("message");
+      if (input === "0212") {
+        messageDiv.textContent = "كل سنة وانتي طيبه يا أجمل داليا في الدنيا ❤️";
+      } else {
+        messageDiv.textContent = "الكود غير صحيح، حاول مرة أخرى!";
+      }
+    }
+  </script>
+</body>
+</html>
